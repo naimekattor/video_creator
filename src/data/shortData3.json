@@ -1,0 +1,124 @@
+{
+  "title": "WHY BILLIONAIRES BORROW INSTEAD OF SELLING STOCK",
+  "concept": "BUY. BORROW. DIE.",
+  "audioFile": "video3-voiceover.mp3",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSec": 33.96,
+  "voiceover": "video3-voiceover.mp3",
+  "scenes": [
+    {
+      "id": "hook",
+      "startSec": 0.0,
+      "endSec": 5.6,
+      "captionText": "Elon Musk & Bezos **rarely sell** their stock to access **cash**.",
+      "highlightColor": "#F59E0B",
+      "visualType": "calloutCard",
+      "visualData": {
+        "icon": "💰",
+        "badge": "WEALTH SECRET",
+        "stat": "RARELY SELL",
+        "subLabel": "They have a smarter strategy",
+        "accentColor": "#F59E0B",
+        "description": "Billionaire wealth strategy"
+      }
+    },
+    {
+      "id": "buy",
+      "startSec": 5.6,
+      "endSec": 10.0,
+      "captionText": "They **buy assets** like stock that can **grow in value**.",
+      "highlightColor": "#10B981",
+      "visualType": "stockPortfolio",
+      "visualData": {
+        "portfolioTotal": 124750000,
+        "rows": [
+          { "label": "Company Shares", "value": 98400000, "pct": "+28.1%", "accentColor": "#10B981" },
+          { "label": "Index Funds",    "value": 18200000, "pct": "+20.3%", "accentColor": "#10B981" },
+          { "label": "Other Assets",   "value": 8150000,  "pct": "+12.7%", "accentColor": "#F59E0B" }
+        ],
+        "accentColor": "#10B981"
+      }
+    },
+    {
+      "id": "sell-warning",
+      "startSec": 10.0,
+      "endSec": 13.7,
+      "captionText": "Selling stock can trigger **capital gains tax**.",
+      "highlightColor": "#EF4444",
+      "visualType": "calloutCard",
+      "visualData": {
+        "icon": "⚠️",
+        "badge": "TAX WARNING",
+        "stat": "TRIGGERS TAX",
+        "subLabel": "Capital gains on appreciated stock",
+        "accentColor": "#EF4444",
+        "description": "Selling = potential tax event"
+      }
+    },
+    {
+      "id": "borrow",
+      "startSec": 13.7,
+      "endSec": 18.6,
+      "captionText": "Instead, they **borrow cash** using their stock as **collateral**.",
+      "highlightColor": "#10B981",
+      "visualType": "collateralLoan",
+      "visualData": {
+        "stockLabel": "STOCK SHARES",
+        "collateralLabel": "COLLATERAL",
+        "loanAmount": 50000000,
+        "loanLabel": "LOAN APPROVED",
+        "accentColor": "#10B981"
+      }
+    },
+    {
+      "id": "loan-income",
+      "startSec": 18.6,
+      "endSec": 23.1,
+      "captionText": "Loan proceeds generally **aren't taxable income** — they must be **repaid**.",
+      "highlightColor": "#10B981",
+      "visualType": "loanVsIncome",
+      "visualData": {
+        "leftLabel": "TAXABLE INCOME",
+        "leftColor": "#EF4444",
+        "rightLabel": "LOAN PROCEEDS",
+        "rightColor": "#10B981",
+        "equationText": "LOAN ≠ INCOME",
+        "accentColor": "#10B981"
+      }
+    },
+    {
+      "id": "die",
+      "startSec": 23.1,
+      "endSec": 28.85,
+      "captionText": "Inherited assets may receive a **new tax basis** at death.",
+      "highlightColor": "#F59E0B",
+      "visualType": "inheritance",
+      "visualData": {
+        "originalBasis": 10000000,
+        "newBasis": 100000000,
+        "originalLabel": "ORIGINAL BASIS",
+        "newLabel": "NEW BASIS (AT DEATH)",
+        "accentColor": "#F59E0B"
+      }
+    },
+    {
+      "id": "buy-borrow-die",
+      "startSec": 28.85,
+      "endSec": 33.96,
+      "captionText": "Three words: **BUY → BORROW → DIE**.",
+      "highlightColor": "#10B981",
+      "visualType": "buyBorrowDie",
+      "visualData": {
+        "steps": [
+          { "word": "BUY",    "icon": "📈", "accentColor": "#10B981", "subtext": "Acquire appreciating assets" },
+          { "word": "BORROW", "icon": "🏦", "accentColor": "#F59E0B", "subtext": "Use stock as collateral" },
+          { "word": "DIE",    "icon": "📄", "accentColor": "#10B981", "subtext": "Heirs get stepped-up basis" }
+        ],
+        "disclaimer": "Educational content only. Tax rules and outcomes vary.",
+        "accentColor": "#10B981"
+      }
+    }
+  ]
+}

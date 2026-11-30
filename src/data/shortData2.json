@@ -1,0 +1,127 @@
+{
+  "title": "The 15/3 Credit Card Hack",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSec": 44.12,
+  "voiceover": "video2-voiceover.mp3.mp3",
+  "scenes": [
+    {
+      "id": "hook",
+      "startSec": 0,
+      "endSec": 3.77,
+      "captionText": "Banks hope you **never understand** how your credit card balance is **reported**.",
+      "highlightColor": "#10B981",
+      "visualType": "creditCard",
+      "visualData": {
+        "animation": "rotateIn",
+        "accentColor": "#10B981",
+        "showGlow": true
+      }
+    },
+    {
+      "id": "due-date-trap",
+      "startSec": 3.77,
+      "endSec": 10.24,
+      "captionText": "Most people pay on the **due date** — but their bank may have **already reported**.",
+      "highlightColor": "#F59E0B",
+      "visualType": "calloutCard",
+      "visualData": {
+        "icon": "📅",
+        "badge": "THE PAYMENT TRAP",
+        "stat": "DUE DATE ≠ CLOSING DATE",
+        "subLabel": "Your bank may report BEFORE you pay",
+        "accentColor": "#F59E0B",
+        "description": "Payment timing mismatch"
+      }
+    },
+    {
+      "id": "statement-closing",
+      "startSec": 10.24,
+      "endSec": 17.65,
+      "captionText": "Your **statement closing date** — that's when many issuers report to the **credit bureaus**.",
+      "highlightColor": "#10B981",
+      "visualType": "timeline",
+      "visualData": {
+        "statementClosingDay": 15,
+        "paymentDueDay": 22,
+        "month": "JANUARY",
+        "reportedBalance": "$4,000",
+        "accentColor": "#10B981",
+        "mode": "closing"
+      }
+    },
+    {
+      "id": "utilization-problem",
+      "startSec": 17.65,
+      "endSec": 23.6,
+      "captionText": "$5,000 limit. **$4,000 balance**. That's **80% utilization** — dangerously high.",
+      "highlightColor": "#EF4444",
+      "visualType": "utilization",
+      "visualData": {
+        "creditLimit": 5000,
+        "balance": 4000,
+        "mode": "single",
+        "accentColor": "#EF4444"
+      }
+    },
+    {
+      "id": "payment-solution",
+      "startSec": 23.6,
+      "endSec": 29.8,
+      "captionText": "Pay down **before** the reporting date — **lower utilization** appears on your credit report.",
+      "highlightColor": "#10B981",
+      "visualType": "paymentUI",
+      "visualData": {
+        "fromBalance": 4000,
+        "toBalance": 500,
+        "creditLimit": 5000,
+        "accentColor": "#10B981"
+      }
+    },
+    {
+      "id": "result",
+      "startSec": 29.8,
+      "endSec": 36.32,
+      "captionText": "Reported balance drops to **$500**. That's just **10% utilization**.",
+      "highlightColor": "#10B981",
+      "visualType": "utilization",
+      "visualData": {
+        "creditLimit": 5000,
+        "balance": 4000,
+        "targetBalance": 500,
+        "mode": "beforeAfter",
+        "accentColor": "#10B981"
+      }
+    },
+    {
+      "id": "credit-score-boost",
+      "startSec": 36.32,
+      "endSec": 38.93,
+      "captionText": "**Lower reported utilization** can help your **credit score**.",
+      "highlightColor": "#10B981",
+      "visualType": "calloutCard",
+      "visualData": {
+        "icon": "📈",
+        "badge": "CREDIT SCORE",
+        "stat": "LOWER UTILIZATION",
+        "subLabel": "CAN HELP YOUR SCORE · Results vary",
+        "accentColor": "#10B981",
+        "description": "Credit improvement"
+      }
+    },
+    {
+      "id": "loop-ending",
+      "startSec": 38.93,
+      "endSec": 44.12,
+      "captionText": "Stop watching your due date. Start watching your **statement closing date**.",
+      "highlightColor": "#10B981",
+      "visualType": "creditCard",
+      "visualData": {
+        "animation": "float",
+        "accentColor": "#10B981",
+        "showGlow": true
+      }
+    }
+  ]
+}
