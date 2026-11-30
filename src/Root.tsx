@@ -1,9 +1,9 @@
-import { MyComposition } from "./Composition";
+import { ShortsComposition } from "./ShortsComposition";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
-      <MyComposition />
+      <ShortsComposition />
     </>
   );
 };

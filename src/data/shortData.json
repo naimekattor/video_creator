@@ -1,0 +1,144 @@
+{
+  "title": "The $100,000 Salary Breakdown",
+  "totalDurationSec": 50.6,
+  "voiceover": "voiceover.mp3",
+  "scenes": [
+    {
+      "id": "scene-intro",
+      "startSec": 0,
+      "endSec": 9.15,
+      "captionText": "Making **$100,000** a year sounds rich until you see what **hits your bank account**.",
+      "highlightColor": "#10B981",
+      "visualType": "animatedNumber",
+      "visualData": {
+        "label": "Gross Annual Salary",
+        "startValue": 0,
+        "endValue": 100000,
+        "prefix": "$",
+        "suffix": "",
+        "accentColor": "#10B981",
+        "animateIn": true
+      }
+    },
+    {
+      "id": "scene-federal-tax",
+      "startSec": 9.15,
+      "endSec": 12.76,
+      "captionText": "**Federal Income Tax** takes roughly **$14,000**.",
+      "highlightColor": "#F59E0B",
+      "visualType": "calloutCard",
+      "visualData": {
+        "icon": "🏛️",
+        "badge": "FEDERAL TAX",
+        "stat": "-$14,000",
+        "subLabel": "Effective Rate: ~14%",
+        "accentColor": "#F59E0B",
+        "description": "Federal Income Tax"
+      }
+    },
+    {
+      "id": "scene-fica",
+      "startSec": 12.76,
+      "endSec": 17.68,
+      "captionText": "**Social Security & Medicare** take another **$7,650**.",
+      "highlightColor": "#F59E0B",
+      "visualType": "calloutCard",
+      "visualData": {
+        "icon": "🏥",
+        "badge": "FICA TAX",
+        "stat": "-$7,650",
+        "subLabel": "Social Security + Medicare",
+        "accentColor": "#F59E0B",
+        "description": "FICA Payroll Tax"
+      }
+    },
+    {
+      "id": "scene-state-tax",
+      "startSec": 17.68,
+      "endSec": 25.28,
+      "captionText": "In **CA or NY**, state & local taxes slice off **$6,000 to $9,000**.",
+      "highlightColor": "#F59E0B",
+      "visualType": "barComparison",
+      "visualData": {
+        "bars": [
+          { "label": "No State Tax", "value": 0, "color": "#10B981" },
+          { "label": "Low / Mid", "value": 6000, "color": "#F59E0B" },
+          { "label": "CA / NY", "value": 9000, "color": "#EF4444" }
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "accentColor": "#F59E0B",
+        "maxValue": 10000
+      }
+    },
+    {
+      "id": "scene-after-taxes",
+      "startSec": 25.28,
+      "endSec": 28.92,
+      "captionText": "You're already down to **$69,000**.",
+      "highlightColor": "#F59E0B",
+      "visualType": "animatedNumber",
+      "visualData": {
+        "label": "After-Tax Income",
+        "startValue": 100000,
+        "endValue": 69000,
+        "prefix": "$",
+        "suffix": "",
+        "accentColor": "#F59E0B",
+        "animateIn": true
+      }
+    },
+    {
+      "id": "scene-rent",
+      "startSec": 28.92,
+      "endSec": 35.84,
+      "captionText": "Subtract **$2,400/mo** for rent — that's **$28,800** gone.",
+      "highlightColor": "#EF4444",
+      "visualType": "calloutCard",
+      "visualData": {
+        "icon": "🏠",
+        "badge": "HOUSING",
+        "stat": "-$28,800",
+        "subLabel": "$2,400 / month average rent",
+        "accentColor": "#EF4444",
+        "description": "Annual Rent"
+      }
+    },
+    {
+      "id": "scene-living-expenses",
+      "startSec": 35.84,
+      "endSec": 43.04,
+      "captionText": "Add **$600** groceries, **$500** car & insurance, **$400** utilities.",
+      "highlightColor": "#EF4444",
+      "visualType": "barComparison",
+      "visualData": {
+        "bars": [
+          { "label": "Groceries", "value": 600, "color": "#F59E0B" },
+          { "label": "Car & Ins.", "value": 500, "color": "#EF4444" },
+          { "label": "Utilities", "value": 400, "color": "#F59E0B" }
+        ],
+        "prefix": "$",
+        "suffix": "/mo",
+        "accentColor": "#EF4444",
+        "maxValue": 750
+      }
+    },
+    {
+      "id": "scene-remaining",
+      "startSec": 43.04,
+      "endSec": 50.6,
+      "captionText": "You're left with less than **$22,000** to save, invest, or enjoy.",
+      "highlightColor": "#10B981",
+      "visualType": "animatedNumber",
+      "visualData": {
+        "label": "What You Actually Keep",
+        "startValue": 69000,
+        "endValue": 21550,
+        "prefix": "$",
+        "suffix": "",
+        "accentColor": "#10B981",
+        "animateIn": true
+      }
+    }
+  ]
+}
